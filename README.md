@@ -37,7 +37,7 @@ A graphical tmux for macOS — multiple terminal panels in one window, resizable
 **Requirements:** Node.js 18+, pnpm
 
 ```bash
-git clone https://github.com/yvesmariano/xmux.git
+git clone https://github.com/y3dev/xmux.git
 cd xmux
 pnpm install
 node node_modules/electron/install.js   # download Electron binary
